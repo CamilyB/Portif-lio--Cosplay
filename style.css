@@ -1,0 +1,40 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+    header {
+        display: flex;
+        margin: 15px;
+        padding: 12px;
+    }
+
+    li, a{
+        display: inline;
+        list-style: none;
+        text-decoration: none;
+        margin: 10px;
+    }
+
+    nav {
+        margin-left: auto;
+    }
+
+    main {
+        display: block;
+        box-sizing: border-box; margin: 15px 250px; 
+        line-height: 1.5;
+        }
+
+    h2, h3, h4 {
+        margin: 10px;
+    }
+
+    section {
+        display: block;
+        margin: 15px 15px;
+    }
+
+    article {
+        display: block;
+        border: 2px solid #413f3f;
+        border-radius: 10px;
+        padding: 15px;
+    }

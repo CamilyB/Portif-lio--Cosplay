@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Portfólio de Cosplay</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Nome da Cosplayer</h1>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#processos">Processos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre">
+            <h2>Sobre</h2>
+            <p>Breve descrição da cosplayer, interesses, personagens preferidos e estilo de trabalho.</p>
+            <p>Localização (cidade / país) e disponibilidade para trabalhos/freelas, se aplicável.</p>
+        </section>
+
+        <section id="galeria">
+            <h2>Galeria de Cosplays</h2>
+
+            <article class="cosplay" id="cosplay-1">
+                <h3>Nome do Cosplay 1 — Personagem (Jogo/Anime/Filme)</h3>
+                <figure>
+                    <img src="imagens/cosplay1-1.jpg" alt="Cosplay 1 - foto principal">
+                    <figcaption>Foto principal do cosplay 1</figcaption>
+                </figure>
+                <p>Resumo curto do conceito do cosplay e da sessão de fotos.</p>
+                <section class="detalhes">
+                    <h4>Detalhes do figurino</h4>
+                    <ul>
+                        <li>Materiais: espuma EVA, tecido, resina, etc.</li>
+                        <li>Técnicas: moulage, pintura a aerógrafo, costura à mão/máquina.</li>
+                        <li>Tempo de produção: ex. 4 semanas.</li>
+                    </ul>
+                    <h4>Processo (etapas principais)</h4>
+                    <ol>
+                        <li>Pesquisa de referências e planejamento.</li>
+                        <li>Criação de moldes e base estrutural.</li>
+                        <li>Montagem, acabamento e pinturas.</li>
+                        <li>Montagem final e sessão de fotos.</li>
+                    </ol>
+                </section>
+
+                <section class="fotos">
+                    <h4>Mais fotos</h4>
+                    <figure>
+                        <img src="imagens/cosplay1-2.jpg" alt="Cosplay 1 - detalhe 1">
+                        <figcaption>Detalhe da armadura</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="imagens/cosplay1-3.jpg" alt="Cosplay 1 - detalhe 2">
+                        <figcaption>Detalhe da pintura</figcaption>
+                    </figure>
+                </section>
+            </article>
+
+            <article class="cosplay" id="cosplay-2">
+                <h3>Nome do Cosplay 2 — Personagem (Jogo/Anime/Filme)</h3>
+                <figure>
+                    <img src="imagens/cosplay2-1.jpg" alt="Cosplay 2 - foto principal">
+                    <figcaption>Foto principal do cosplay 2</figcaption>
+                </figure>
+                <p>Resumo do conceito e desafios do projeto.</p>
+                <section class="detalhes">
+                    <h4>Detalhes do figurino</h4>
+                    <ul>
+                        <li>Materiais: thermoplast, tecido sintético, etc.</li>
+                        <li>Técnicas: impressão 3D, costura técnica.</li>
+                        <li>Tempo de produção: ex. 2 meses.</li>
+                    </ul>
+                    <h4>Processo (etapas principais)</h4>
+                    <ol>
+                        <li>Modelagem e impressão/recorte.</li>
+                        <li>Acabamento e encaixe das peças.</li>
+                        <li>Testes de movimento e ajustes.</li>
+                    </ol>
+                </section>
+
+                <section class="fotos">
+                    <h4>Mais fotos</h4>
+                    <figure>
+                        <img src="imagens/cosplay2-2.jpg" alt="Cosplay 2 - detalhe 1">
+                        <figcaption>Detalhe do acessório</figcaption>
+                    </figure>
+                </section>
+            </article>
+        </section>
+
+        <section id="processos">
+            <h2>Processos e Tutoriais</h2>
+
+            <article>
+                <h3>Tutorial: Construindo uma peça básica de armadura</h3>
+                <p>Resumo do tutorial e nível de dificuldade.</p>
+                <h4>Materiais</h4>
+                <ul>
+                    <li>Espuma EVA 5mm</li>
+                    <li>Cola quente</li>
+                    <li>Primer e tinta acrílica</li>
+                </ul>
+                <h4>Passos</h4>
+                <ol>
+                    <li>Desenhar e cortar o padrão.</li>
+                    <li>Selar e montar as partes com cola quente.</li>
+                    <li>Aplicar primer e pintar em camadas finas.</li>
+                </ol>
+                <p>Notas e dicas de segurança (ventilação, uso de máscara, testes em pequenas áreas).</p>
+            </article>
+
+            <article>
+                <h3>Processo: Peruca e maquiagem</h3>
+                <ul>
+                    <li>Escolha da peruca e corte básico</li>
+                    <li>Fixação com fita e cola apropriada</li>
+                    <li>Maquiagem: base, contorno, olhos e acabamento</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="contato">
+            <h2>Contato</h2>
+            <p>Formulário para pedidos, comissões e parcerias.</p>
+            <form action="#" method="post" enctype="multipart/form-data">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="assunto">Assunto</label>
+                <input type="text" id="assunto" name="assunto">
+
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+
+                <label for="anexo">Anexar referência (opcional)</label>
+                <input type="file" id="anexo" name="anexo" accept="image/*">
+
+                <button type="submit">Enviar</button>
+            </form>
+
+            <h3>Redes sociais</h3>
+            <ul>
+                <li><a href="#" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                <li><a href="#" target="_blank" rel="noopener noreferrer">Twitter / X</a></li>
+                <li><a href="#" target="_blank" rel="noopener noreferrer">Ko-fi / Patreon</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Créditos de fotos e agradecimentos.</p>
+        <p>&copy; <span id="ano">2026</span> Nome da Cosplayer</p>
+    </footer>
+</body>
+</html>
